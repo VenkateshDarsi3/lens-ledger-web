@@ -4483,3 +4483,28 @@ body.preloader-active {
 
 /* Hide on admin shell */
 .admin-active .music-toggle-btn { display: none; }
+
+/* Single Client Galleries card */
+.portfolio-card-galleries {
+  grid-column: 1 / -1;
+  min-height: 460px;
+  background-image:
+    linear-gradient(to top, rgba(12,8,4,0.82) 0%, rgba(12,8,4,0.5) 38%, rgba(12,8,4,0) 72%),
+    url("assets/client-galleries.jpg");
+  background-size: cover;
+  background-position: center, center 70%;
+  background-repeat: no-repeat;
+  background-origin: border-box;
+  background-color: #0c0804;
+}
+.portfolio-card-galleries .portfolio-arrow { color: #fff; opacity: 1; }
+@media (max-width: 760px) {
+  .portfolio-card-galleries {
+    min-height: 420px;
+    background-image:
+      linear-gradient(to top, #0c0804 30%, rgba(12,8,4,0.72) 46%, rgba(12,8,4,0) 68%),
+      url("assets/client-galleries.jpg");
+    background-size: cover, auto 71%;
+    background-position: center, 43% top;
+  }
+}
